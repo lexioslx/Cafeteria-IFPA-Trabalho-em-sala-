@@ -8,15 +8,18 @@ O projeto consiste em um site de cafeteria, desenvolvido utilizando tecnologias 
 HTML5
 CSS3
 JavaScript
+
 📂 Arquivos do projeto
 index.html – Estrutura da página.
 style.css – Estilização do site.
 script.js – Funcionalidades e interações.
 if logo.webp – Logo utilizada no projeto.
+
 🚀 Como executar
 Baixe ou clone este repositório.
 Abra a pasta do projeto.
 Execute o arquivo index.html no navegador.
+
 🎓 Instituição
 Instituto Federal do Pará (IFPA).
 
